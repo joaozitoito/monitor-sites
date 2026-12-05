@@ -25,21 +25,37 @@ Python 3, `requests`, `python-dotenv`, HTTP/HTTPS, JSON, Webhook do Discord.
 5. Ajuste os sites em `sites.json` e rode `python monitor.py` (Ctrl+C para parar). Teste: `python test_monitor.py`.
 
 ## 5. Demonstração
-1. Monitor iniciado no terminal:
+1. Monitor iniciado no terminal, com os 4 sites no ar:
 
-![Terminal](prints/1-terminal.png)
+![Monitor iniciado no terminal, com os 4 sites no ar](prints/1-terminal.png)
 
-2. Resumo inicial no Discord:
+2. Resumo inicial enviado ao Discord:
 
-![Resumo no Discord](prints/2-discord-inicio.png)
+![Resumo inicial enviado ao Discord](prints/2-discord-inicio.png)
 
-3. Site tirado do ar (alerta de queda):
+3. Teste: pausei o projeto do portfólio na Vercel:
 
-![Alerta de queda](prints/3-discord-queda.png)
+![Teste: pausei o projeto do portfólio na Vercel](prints/3-vercel-pausado.png)
 
-4. Site de volta (alerta de retorno):
+4. O portfólio passa a responder HTTP 503:
 
-![Alerta de volta](prints/4-discord-volta.png)
+![O portfólio passa a responder HTTP 503](prints/4-site-503.png)
+
+5. O monitor detecta e avisa a queda no Discord:
+
+![O monitor detecta e avisa a queda no Discord](prints/5-discord-queda.png)
+
+6. Retomei o projeto na Vercel:
+
+![Retomei o projeto na Vercel](prints/6-vercel-retomado.png)
+
+7. O portfólio volta ao ar:
+
+![O portfólio volta ao ar](prints/7-site-de-volta.png)
+
+8. O monitor avisa que o site voltou:
+
+![O monitor avisa que o site voltou](prints/8-discord-volta.png)
 
 ## 6. Melhorias Futuras
 - Salvar histórico de quedas.
