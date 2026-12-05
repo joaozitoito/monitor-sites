@@ -4,6 +4,8 @@
 Conferir à mão se os sites que cuido estão no ar é repetitivo, e uma queda pode passar horas despercebida.
 O script confere sozinho e avisa no Discord quando um site cai ou volta.
 
+**Ganho prático:** não preciso mais abrir site por site, e fico sabendo de uma queda em segundos, pelo celular, em vez de descobrir quando um cliente reclama.
+
 ## 2. Arquitetura e Fluxo
 ```mermaid
 flowchart LR
@@ -13,12 +15,17 @@ flowchart LR
   D -- sim --> E[POST no Webhook do Discord]
   D -- não --> A
 ```
+Ao iniciar, o script também envia ao Discord um resumo com o status de todos os sites.
 
 ## 3. Tecnologias e APIs
 Python 3, `requests`, `python-dotenv`, HTTP/HTTPS, JSON, Webhook do Discord.
 
 ## 4. Pré-requisitos e Como Executar
-1. Python 3.10+. Clone o repositório e entre na pasta.
+1. Instale o Python 3.10+ e clone o repositório:
+   ```
+   git clone https://github.com/joaozitoito/monitor-sites.git
+   cd monitor-sites
+   ```
 2. `pip install -r requirements.txt`
 3. No Discord: Configurações do canal > Integrações > Webhooks > copie a URL.
 4. Copie `.env.example` para `.env` e cole a URL.
@@ -49,7 +56,7 @@ Python 3, `requests`, `python-dotenv`, HTTP/HTTPS, JSON, Webhook do Discord.
 
 ![Retomei o projeto na Vercel](prints/6-vercel-retomado.png)
 
-7. O portfólio volta ao ar:
+7. O portfólio (joaovitorgoes-portfolio.vercel.app) volta ao ar:
 
 ![O portfólio volta ao ar](prints/7-site-de-volta.png)
 
